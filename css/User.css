@@ -1,0 +1,143 @@
+  body {
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      padding: 2rem 1rem;
+      color: #333;
+      overflow-x: hidden;
+    }
+    .profile-card {
+      background: rgba(255 255 255 / 0.95);
+      backdrop-filter: blur(12px);
+      border-radius: 1.5rem;
+      max-width: 400px;
+      margin: 3rem auto;
+      padding: 2rem;
+      box-shadow: 0 0.5rem 1rem rgb(118 75 162 / 0.4);
+      position: relative;
+      overflow: hidden;
+      transition: box-shadow 0.4s ease, transform 0.4s ease;
+      cursor: default;
+    }
+    .profile-card:hover {
+      box-shadow: 0 1rem 2rem rgb(118 75 162 / 0.7);
+      transform: translateY(-8px) scale(1.03);
+    }
+    .profile-img {
+      width: 9rem;
+      height: 9rem;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid #6f42c1;
+      box-shadow: 0 0.25rem 0.5rem rgb(118 75 162 / 0.5);
+      transition: transform 0.5s ease;
+      will-change: transform;
+    }
+    .profile-card:hover .profile-img {
+      transform: rotate(10deg) scale(1.1);
+    }
+    h1 {
+      color: #6f42c1;
+      font-weight: 600;
+      transition: color 0.4s ease;
+    }
+    .profile-card:hover h1 {
+      color: #5a32a3;
+    }
+    .info-icon {
+      color: #6f42c1;
+      font-size: 1.25rem;
+      width: 1.5rem;
+      transition: color 0.4s ease;
+      flex-shrink: 0;
+    }
+    .profile-card:hover .info-icon {
+      color: #5a32a3;
+    }
+    .change-password {
+      color: #6f42c1;
+      font-weight: 600;
+      text-decoration: none;
+      position: relative;
+      display: inline-block;
+      transition: color 0.4s ease;
+      cursor: pointer;
+    }
+    /* .change-password::after {
+      content: "";
+      position: absolute;
+      width: 100%;
+      height: 2px;
+      background: #6f42c1;
+      left: 0;
+      bottom: -3px;
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform 0.3s ease;
+      border-radius: 1px;
+    } */
+    .change-password:hover,
+    .change-password:focus {
+      color: #5a32a3;
+      outline: none;
+    }
+    .change-password:hover::after,
+    .change-password:focus::after {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+    .btn-purple {
+      background-color: #6f42c1 !important;
+      border: none;
+      font-weight: 600;
+      transition: background-color 0.4s ease, box-shadow 0.4s ease,
+        transform 0.3s ease;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 0.5rem;
+      user-select: none;
+    }
+    .btn-purple:hover,
+    .btn-purple:focus {
+      background-color: #5a32a3;
+      box-shadow: 0 0.5rem 1rem rgb(90 50 163 / 0.6);
+      transform: translateY(-3px);
+      outline: none;
+    }
+    .btn-purple:active {
+      transform: translateY(0);
+      box-shadow: none;
+    }
+    /* Unique animated underline on hover for the button icon */
+    .btn-purple i {
+      position: relative;
+      transition: color 0.4s ease;
+    }
+    .btn-purple:hover i {
+      color: #d8b4fe;
+      animation: pulseIcon 1.2s infinite alternate ease-in-out;
+    }
+    @keyframes pulseIcon {
+      0% {
+        transform: scale(1);
+        text-shadow: 0 0 4px #d8b4fe;
+      }
+      100% {
+        transform: scale(1.2);
+        text-shadow: 0 0 12px #d8b4fe;
+      }
+    }
+    /* Smooth fade-in on page load */
+    main {
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeInUp 0.8s ease forwards;
+      animation-delay: 0.2s;
+    }
+    @keyframes fadeInUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }

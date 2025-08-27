@@ -1,0 +1,104 @@
+  
+   body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      padding: 2rem 1rem;
+      color: #333;
+    }
+    .container-card {
+      background: rgba(255 255 255 / 0.95);
+      backdrop-filter: blur(12px);
+      border-radius: 1.5rem;
+      box-shadow: 0 25px 50px -12px rgb(120 46 255 / 0.25);
+      max-width: 900px;
+      margin: auto;
+      padding: 2rem 2.5rem;
+      position: relative;
+    }
+    h1 {
+      color: #5b21b6;
+      font-weight: 700;
+      margin-bottom: 1.5rem;
+      text-align: center;
+    }
+    .btn-purple {
+      background-color: #7c3aed !important;
+      color: #fff !important;
+      transition: background-color 0.3s ease !important;
+    }
+    .btn-purple:hover,
+    .btn-purple:focus {
+      background-color: #5b21b6 !important;
+      color: #fff !important;
+    }
+    .form-label {
+      font-weight: 600 !important;
+      color: #5b21b6 !important;
+    }
+    .table thead {
+      background-color: #7c3aed;
+      color: white;
+    }
+    .table tbody tr:hover {
+      background-color: #f3e8ff ;
+      
+    }
+    
+    .action-btns i {
+      cursor: pointer;
+      font-size: 1.1rem;
+      transition: color 0.3s ease;
+    }
+    .action-btns i.edit:hover {
+      color: #2563eb;
+    }
+    .action-btns i.delete:hover {
+      color: #dc2626;
+    }
+    /* Modal customizations */
+    .modal-header {
+      background-color: #7c3aed;
+      color: white;
+      font-weight: 700;
+    }
+    .form-select:focus,
+    .form-control:focus {
+      border-color: #7c3aed;
+      box-shadow: 0 0 0 0.25rem rgb(124 58 237 / 0.25);
+    }
+    /* Logout button */
+    #btnLogout {
+      position: absolute;
+      top: 1rem;
+      right: 1.5rem;
+      background-color: #dc2626;
+      border: none;
+      color: white;
+      font-weight: 600;
+      padding: 0.375rem 0.75rem;
+      border-radius: 0.5rem;
+      box-shadow: 0 4px 8px rgb(220 38 38 / 0.4);
+      transition: background-color 0.3s ease;
+      cursor: pointer;
+      z-index: 20;
+    }
+    #btnLogout:hover,
+    #btnLogout:focus {
+      background-color: #b91c1c;
+      outline: none;
+      color: white;
+    }
+    /* Responsive adjustments */
+    @media (max-width: 576px) {
+      .container-card {
+        padding: 1.5rem 1.5rem 3rem;
+      }
+      #btnLogout {
+        top: 0.75rem;
+        right: 1rem;
+        padding: 0.3rem 0.6rem;
+        font-size: 0.9rem;
+      }
+    }
+  

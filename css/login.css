@@ -1,0 +1,190 @@
+
+   body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+      min-height: 100vh;
+      overflow-x: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+    }
+    /* Floating circles */
+    .circle {
+      position: absolute;
+      border-radius: 50%;
+      opacity: 0.15;
+      animation-timing-function: ease-in-out;
+      animation-iteration-count: infinite;
+      animation-direction: alternate;
+      z-index: 0;
+    }
+    .circle1 {
+      width: 120px;
+      height: 120px;
+      background: #ffffff;
+      top: 10%;
+      left: 15%;
+      animation-name: float1;
+      animation-duration: 6s;
+    }
+    .circle2 {
+      width: 80px;
+      height: 80px;
+      background: #a78bfa;
+      top: 70%;
+      left: 10%;
+      animation-name: float2;
+      animation-duration: 8s;
+    }
+    .circle3 {
+      width: 150px;
+      height: 150px;
+      background: #c4b5fd;
+      top: 40%;
+      right: 15%;
+      animation-name: float3;
+      animation-duration: 7s;
+    }
+    .circle4 {
+      width: 100px;
+      height: 100px;
+      background: #d8b4fe;
+      top: 80%;
+      right: 25%;
+      animation-name: float4;
+      animation-duration: 9s;
+    }
+    @keyframes float1 {
+      0% {
+        transform: translateY(0) translateX(0);
+        opacity: 0.15;
+      }
+      100% {
+        transform: translateY(-20px) translateX(10px);
+        opacity: 0.3;
+      }
+    }
+    @keyframes float2 {
+      0% {
+        transform: translateY(0) translateX(0);
+        opacity: 0.15;
+      }
+      100% {
+        transform: translateY(15px) translateX(-10px);
+        opacity: 0.3;
+      }
+    }
+    @keyframes float3 {
+      0% {
+        transform: translateY(0) translateX(0);
+        opacity: 0.15;
+      }
+      100% {
+        transform: translateY(-15px) translateX(-15px);
+        opacity: 0.3;
+      }
+    }
+    @keyframes float4 {
+      0% {
+        transform: translateY(0) translateX(0);
+        opacity: 0.15;
+      }
+      100% {
+        transform: translateY(20px) translateX(15px);
+        opacity: 0.3;
+      }
+    }
+    /* Floating label style */
+    .form-floating > input:focus ~ label,
+    .form-floating > input:not(:placeholder-shown) ~ label {
+      opacity: 1;
+      transform: translateY(-1.25rem) scale(0.85);
+      color: #7c3aed;
+    }
+    .form-floating > label {
+      transition: all 0.3s ease;
+      opacity: 0.6;
+      font-weight: 600;
+      color: #6c757d;
+    }
+    /* Button shine animation */
+    .btn-shine {
+      position: relative;
+      overflow: hidden;
+      z-index: 0;
+      transition: background-color 0.3s ease;
+    }
+    .btn-shine::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -75%;
+      width: 50%;
+      height: 100%;
+      background: linear-gradient(
+        120deg,
+        rgba(255, 255, 255, 0) 0%,
+        rgba(255, 255, 255, 0.4) 50%,
+        rgba(255, 255, 255, 0) 100%
+      );
+      transform: skewX(-25deg);
+      transition: left 0.7s ease;
+      z-index: 1;
+    }
+    .btn-shine:hover::before {
+      left: 125%;
+    }
+    /* Shake animation on error */
+    @keyframes shake {
+      0%, 100% {
+        transform: translateX(0);
+      }
+      20%, 60% {
+        transform: translateX(-8px);
+      }
+      40%, 80% {
+        transform: translateX(8px);
+      }
+    }
+    .shake {
+      animation: shake 0.4s ease;
+    }
+    /* Card styling */
+    .login-card {
+      position: relative;
+      z-index: 10;
+      background: rgba(255 255 255 / 0.9);
+      backdrop-filter: blur(12px);
+      border-radius: 1.5rem;
+      box-shadow: 0 25px 50px -12px rgb(120 46 255 / 0.25);
+      max-width: 400px;
+      width: 100%;
+      padding: 3rem 2.5rem;
+      transition: transform 0.7s ease, opacity 0.7s ease;
+    }
+    /* Password toggle button */
+    .password-toggle-btn {
+      border: none;
+      background: transparent;
+      position: absolute;
+      top: 50%;
+      right: 0.75rem;
+      transform: translateY(-50%);
+      color: #6c757d;
+      cursor: pointer;
+      font-size: 1.1rem;
+      z-index: 2;
+    }
+    .password-toggle-btn:hover,
+    .password-toggle-btn:focus {
+      color: #7c3aed;
+      outline: none;
+    }
+    /* Responsive adjustments */
+    @media (max-width: 576px) {
+      .login-card {
+        padding: 2rem 1.5rem;
+      }
+    }
+ 
